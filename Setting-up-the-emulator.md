@@ -6,7 +6,7 @@ It is recommended to use Chocolatey to install the dependencies.
 _Note: To open an administrative PowerShell, Click Start, type "PowerShell", right-click "Windows PowerShell", and then click "Run as administrator"._
 
 ## Step 1: Install dependencies
-Invoke the following commands in an administrative PowerShell
+Invoke the following commands in an administrative PowerShell:
 
 ```
 choco install cmake -y --installargs 'ADD_CMAKE_TO_PATH=System'
