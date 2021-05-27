@@ -1,0 +1,7 @@
+* [Basic obstacle avoidance](https://github.com/DIT112-V21/group-14/wiki/Basic-obstacle-avoidance)
+* [GUI prototype](https://github.com/DIT112-V21/group-14/wiki/GUI-prototype)
+* [Keyboard/Controller support](https://github.com/DIT112-V21/group-14/wiki/Keyboard-Controller-support)
+* [Connect front and back end](https://github.com/DIT112-V21/group-14/wiki/Connect-front-and-back-end)
+* [Implement computer vision](https://github.com/DIT112-V21/group-14/wiki/Implement-computer-vision)
+* [GUI Refinement](https://github.com/DIT112-V21/group-14/wiki/GUI-Refinement)
+* [Finalize the project](https://github.com/DIT112-V21/group-14/wiki/Finalize-the-project)
