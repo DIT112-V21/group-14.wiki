@@ -15,7 +15,7 @@ choco install visualstudio2019buildtools -y --package-parameters "--add Microsof
 ```
 
 ## Step 2: Install SMCE-Godot
-Go on SMCE emulator’s releases page, and [download the SMCE_gd v1.2.2 .msi installer.](https://github.com/ItJustWorksTM/smce-gd/releases/tag/v1.2.2)
+Go on SMCE emulator’s releases page, and [download the SMCE_gd v1.2.0 .msi installer.](https://github.com/ItJustWorksTM/smce-gd/releases/tag/v1.2.0)
 
 _Note: Developers who are interested in car modding should [install the latest release.](https://github.com/ItJustWorksTM/smce-gd/releases)_
 
