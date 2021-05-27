@@ -4,7 +4,7 @@
   * [Setting up the application](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-application)
   * [Installing MQTT broker](https://github.com/DIT112-V21/group-14/wiki/Installing-MQTT-broker)
   * [Setting up Python - WIP]()
-* Milestones
+* [Milestones](https://github.com/DIT112-V21/group-14/wiki/Milestones)
   * [Basic obstacle avoidance](https://github.com/DIT112-V21/group-14/wiki/Basic-obstacle-avoidance)
   * [GUI prototype](https://github.com/DIT112-V21/group-14/wiki/GUI-prototype)
   * [Keyboard/Controller support](https://github.com/DIT112-V21/group-14/wiki/Keyboard-Controller-support)
