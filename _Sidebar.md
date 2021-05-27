@@ -1,4 +1,4 @@
-* [Introduction](https://github.com/DIT112-V21/group-14/wiki/Introduction)
+* [Home](https://github.com/DIT112-V21/group-14/wiki)
 * [Guides](https://github.com/DIT112-V21/group-14/wiki/Guides)
   * [Setting up the emulator](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-emulator)
   * [Setting up the application](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-application)
