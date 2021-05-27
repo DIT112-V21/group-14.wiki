@@ -1,5 +1,9 @@
 # Option 1: The easy way (recommended)
 
+## Step 1: Installing the App
+
+Go to our [releases page](https://github.com/DIT112-V21/group-14/releases) and download the latest ```.zip``` file. 
+
 # Option 2: The hard way
 
 ## Step 1: Getting NPM
