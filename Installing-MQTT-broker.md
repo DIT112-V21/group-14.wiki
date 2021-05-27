@@ -4,7 +4,7 @@
 
 ## Step 2: Start Mosquitto's networking service
 
-To start Mosquitto you might need to open a command prompt window and type the following:
+To start Mosquitto you might need to open a command prompt window as an administrator and type the following:
 
 ```
 net start mosquitto
