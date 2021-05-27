@@ -9,7 +9,7 @@ To start Mosquitto you might need to open a command prompt window and type the f
 ```
 net start mosquitto
 ```
-_Note: In some cases this step is not necessary. You may check whether you already have the network service running by typing ```net start``` and search for **Mosquitto broker**._ 
+_Note: In some cases this step is not necessary. You may check whether you already have the network service running by typing_ ```net start``` _and search for **Mosquitto broker**._ 
 
 ## Step 3: Install MQTT Explorer (highly recommended for beginners)
 
