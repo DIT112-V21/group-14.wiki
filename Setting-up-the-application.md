@@ -4,6 +4,8 @@
 
 Go to our [releases page](https://github.com/DIT112-V21/group-14/releases) and download the latest ```.zip``` file. 
 
+To be continued...
+
 # Option 2: The hard way
 
 ## Step 1: Getting NPM
