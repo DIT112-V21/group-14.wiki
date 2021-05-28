@@ -26,4 +26,4 @@
 
 5. John want to start work with the car so he pressing “Connect to car”
 
-The scenario is successful if the user completes all steps without problems, bags and lags and in less than 2 minutes.
+The scenario is successful if the user completes all steps without problems, bugs and lags and in less than 2 minutes.
