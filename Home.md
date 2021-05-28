@@ -1,4 +1,4 @@
-Welcome to the group-14 wiki!
+<h1 align="center">Welcome to Group 14 wiki!</h1>
 
 <p align="center"><img src="https://user-images.githubusercontent.com/50659238/119976811-f24d3a80-bfb7-11eb-9edc-e22ecee6132b.png" width="480" height="auto"></p>
 
