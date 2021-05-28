@@ -1,10 +1,16 @@
-# Option 1: The easy way (recommended)
+# Option 1: The easy way
 
-## Step 1: Installing the App
+## Step 1: Download Zip
 
 Go to our [releases page](https://github.com/DIT112-V21/group-14/releases) and download the latest ```.zip``` file. 
 
-To be continued...
+## Step 2: Unzip
+
+Unzip the recently downloaded ```Kachow.zip``` to a location of your liking.
+
+## Step 3: Launch App
+
+Open the unzipped folder and start the application by opening ```Kachow.exe```
 
 # Option 2: The hard way
 
