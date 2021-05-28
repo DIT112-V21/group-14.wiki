@@ -12,6 +12,8 @@ Unzip the recently downloaded ```Kachow.zip``` to a location of your liking.
 
 Open the unzipped folder and start the application by opening ```Kachow.exe```
 
+**NOTE:** _You do not need to download Arduino sketches and ML models, they are included in the ```.zip```_ 
+
 # Option 2: The hard way
 
 ## Step 1: Getting NPM
