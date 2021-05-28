@@ -16,4 +16,4 @@
 
 
 
-The scenario is successful if the user completes all steps without problems, bags or lags and in less than 1 minutes.
+The scenario is successful if the user completes all steps without problems, bugs or lags and in less than 1 minutes.
