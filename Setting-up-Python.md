@@ -14,7 +14,7 @@ Click download, it will take you to Anaconda Installers, once there, choose the 
 
 2.3 Click on **_Create_** and, for the packages, choose Python 3.6.
 
-2.4 After it is created go back to the Home tab and install **"CMD.exe Prompt"** and (optionally - see [Alternative Step 4](#alternative-step-4)) **"Spyder"**
+2.4 After it is created go back to the Home tab and install **"CMD.exe Prompt"** and (optionally - see [Alternative Step 4](##step-4:-alternative-step-4)) **"Spyder"**
 
 ## Step 3: CMD.exe Prompt
 
