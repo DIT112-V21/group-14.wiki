@@ -6,13 +6,13 @@
 
 
 
-John wants to use “Darkness McCroc” and make this app attractive for himself.
+1.John wants to use “Darkness McCroc” and make this app attractive for himself.
 
 
-John successfully logs into  “Darkness McCroc” by entering the own login and the password
+2.John successfully logs into  “Darkness McCroc” by entering the own login and the password
 
 
-John want to change the app theme style so he pressed the “Dark mode” container in “Settings”
+3.John want to change the app theme style so he pressed the “Dark mode” container in “Settings”
 
 
 
