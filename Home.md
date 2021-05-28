@@ -1,4 +1,13 @@
+Welcome to the group-14 wiki!
+
 <p align="center"><img src="https://user-images.githubusercontent.com/50659238/119976811-f24d3a80-bfb7-11eb-9edc-e22ecee6132b.png" width="480" height="auto"></p>
 
+## Getting Started
 
-Welcome to the group-14 wiki!
+Instructions for setting the whole system up are available on our wiki.
+
+* [SMCE](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-emulator)
+* [Application](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-application)
+* [MQTT](https://github.com/DIT112-V21/group-14/wiki/Installing-MQTT-broker)
+* [Python](https://github.com/DIT112-V21/group-14/wiki/Setting-up-Python)
+
