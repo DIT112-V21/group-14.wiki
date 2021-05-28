@@ -5,7 +5,6 @@
   * [Installing MQTT broker](https://github.com/DIT112-V21/group-14/wiki/Installing-MQTT-broker)
   * [Setting up Python](https://github.com/DIT112-V21/group-14/wiki/Setting-up-Python)
   * [User manual](https://github.com/DIT112-V21/group-14/wiki/User-manual)
-  * [Credits](https://github.com/DIT112-V21/group-14/wiki/Credits)
 * [Milestones](https://github.com/DIT112-V21/group-14/wiki/Milestones)
   * [Basic obstacle avoidance](https://github.com/DIT112-V21/group-14/wiki/Basic-obstacle-avoidance)
   * [GUI prototype](https://github.com/DIT112-V21/group-14/wiki/GUI-prototype)
@@ -14,4 +13,4 @@
   * [Implement computer vision](https://github.com/DIT112-V21/group-14/wiki/Implement-computer-vision)
   * [GUI Refinement](https://github.com/DIT112-V21/group-14/wiki/GUI-Refinement)
   * [Finalize the project](https://github.com/DIT112-V21/group-14/wiki/Finalize-the-project)
-
+* [Credits](https://github.com/DIT112-V21/group-14/wiki/Credits)
