@@ -17,9 +17,9 @@ To be continued...
 Open your Command Prompt and navigate to the directory where you want the cloned repository to be added.
 To do this, type cd and add your folder location.
 
-Example:
+Example (this will clone the repo to your desktop):
 ```
-cd C:\Users\user\Kachow
+cd C:\Users\user\Desktop
 ```
 
 Once you are in the desired directory, type:
