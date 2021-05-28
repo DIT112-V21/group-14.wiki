@@ -1,6 +1,6 @@
 ## **`Login page`**
 
-Before starting our program, you should enter your username and password in their respective fields. 
+After starting our program, you should enter your username and password in their respective fields. 
 There is currently no user database, thus any inputs work. The login page is for at the moment just a proof of concept
 
 ![start page](https://i.imgur.com/LSibB3h.png )
@@ -11,13 +11,13 @@ After that, press “Login” to continue...
 
 ## **`Main page`**
 
-When you will be redirected to “The main page”, you will see the default settings of Darkness McCroc:
+You will then be redirected to “The main page” and you will see the default settings of Darkness McCroc:
 
 ![](https://i.imgur.com/OnvxkM9.png )
 
 Here you can choose, which function you want to use :
 * If you want to start controlling the car - click “**Connect to car**”
-* If  for some reason, you will not like the style of background music, you can change it on “**Settings**” page
+* If  for some reason, you do not like the style of background music, you can change it on “**Settings**” page
 * If you want to change your profile or log out - click “**Log out**”
 * In case you want to learn more about the developers of the app, you may visit “**Credits**”
 
@@ -36,13 +36,13 @@ To get help tips as seen in image 3, you can hover on speed, manual mode, and cr
 
 The data can differ if you choose different modes, these changing modes are **manual mode, gear, and cruise control**.
 
-In default all these modes are turned off, to activate 
+In default all these modes are turned off.
 
 **Manual mode**: Press M to activate, Shift to go up a gear, Ctrl to go down a gear, and press N to deactivate.
 
-**Gear**: It will state “automatic” as default. When manual mode is activated it will show the gear that you are driving in as you upshift or downshift. 
+**Gear**: It will state “Automatic” as default. When manual mode is activated it will show the gear that you are driving in as you upshift or downshift. 
 
-**Cruise control**: Press C to activate, then press W to set the speed and release when satisfied with the speed. To deactivate press C or S.
+**Cruise control**: Press C to activate, then press W to set the speed and release when satisfied with the speed. To deactivate press C or simply brake by pressing S.
 
 The switch view button that can be pressed on the page will swap screens to the AI screen as seen in image 2.
 
@@ -58,13 +58,13 @@ In the current version of this application object detection only works for trees
 
 ## **`Settings page`**
 
-First of all, we recommend you to set up this app as your wish and click “Settings”
+First of all, we recommend you to configurate this app to your liking. The settings button is visible on the main screen in the application.
 
 ![](https://i.imgur.com/qt7g5MA.png )
 
 Here you can change the style to Dark mode, mute, or set the volume for the music. 
 
-The settings button is visible on the main screen in the application. Once the settings buttons have been pressed, you will have three different options on the page: toggle buttons and one is a slider. 
+Once the settings buttons have been pressed, you will have three different options on the page: toggle buttons and one is a slider. 
 
 The first toggle button is mute music, once it has been pressed on the music will be muted throughout the whole application.
 
