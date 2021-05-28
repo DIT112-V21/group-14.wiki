@@ -10,4 +10,5 @@ Instructions for setting the whole system up are available on our wiki.
 * [Application](https://github.com/DIT112-V21/group-14/wiki/Setting-up-the-application)
 * [MQTT](https://github.com/DIT112-V21/group-14/wiki/Installing-MQTT-broker)
 * [Python](https://github.com/DIT112-V21/group-14/wiki/Setting-up-Python)
+* [User manual](https://github.com/DIT112-V21/group-14/wiki/User-manual)
 
