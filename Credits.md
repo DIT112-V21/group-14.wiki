@@ -30,6 +30,6 @@
 ## Special thanks to: 
 * https://stackoverflow.com/questions/21300921
 * https://stackoverflow.com/questions/19764018
-* https://www.w3schools.com/html/default.asp
+* [W3Schools](https://www.w3schools.com/)
 * [SMCE-gd](https://github.com/ItJustWorksTM/smce-gd/)
 * Teaching team behind DIT112 2021
