@@ -22,7 +22,7 @@
 * [CSS](https://www.w3schools.com/css/)
 * [MQTT](https://mosquitto.org/)
 * [Python](https://www.python.org/)
-* Anaconda(https://www.anaconda.com/)
+* [Anaconda](https://www.anaconda.com/)
 * [Tensorflow](https://www.tensorflow.org/)
 * [Arduino](https://www.arduino.cc/)
 
