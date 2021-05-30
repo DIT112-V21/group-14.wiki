@@ -20,6 +20,12 @@ Done with the setup but don't know how to work with the application itself? Don'
 
 * [User Manual](https://github.com/DIT112-V21/group-14/wiki/User-manual)
 
+## Credits
+
+A full list of contributors, technologies and resources used as well as people and organizations without whom the development of this project would not have been possible can be found here:
+
+* [Credits](https://github.com/DIT112-V21/group-14/wiki/Credits)
+
 
 
 
